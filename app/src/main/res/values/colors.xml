@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="semi_white">#78FFFFFF</color>
+    <color name="demi_white">#1FFFFFFF</color>
+
+
+<!--    background-->
+    <color name="dark_blue">#00030F</color>
+
+<!--    gradient -->
+    <color name="item_3">#0000041D</color>
+    <color name="item_2">#C7061DA4</color>
+    <color name="item_1">#0029E4</color>
+    <color name="semi_blue">#61365FFA</color>
+    <color name="active_blue">#032CD3</color>
+
+    <color name="filter_blue">#E11745C3</color>
+
+
+<!--    silent-->
+    <color name="sl_item_3">#00000000</color>
+    <color name="sl_item_2">#41454B5F</color>
+    <color name="sl_item_1">#D5E0E6F6</color>
+
+    <color name="sl_lb_item_3">#00000000</color>
+    <color name="sl_lb_item_2">#304A4F73</color>
+    <color name="sl_lb_item_1">#CDD8DCFF</color>
+
+    <color name="sl_mb_item_3">#8BD0D5EF</color>
+    <color name="sl_mb_item_2">#84060612</color>
+    <color name="sl_mb_item_1">#000000</color>
+
+    <color name="sl_mb_item_33">#8B4C4C52</color>
+    <color name="sl_mb_item_22">#72141428</color>
+    <color name="sl_mb_item_11">#161515</color>
+
+
+    <!--    music gradient-->
+    <color name="mb_item_3">#8B2140C8</color>
+    <color name="mb_item_2">#A2030847</color>
+    <color name="mb_item_1">#020A37</color>
+
+
+    <color name="lb_item_3">#00010828</color>
+    <color name="lb_item_2">#C710218E</color>
+    <color name="lb_item_1">#828EFF</color>
+
+
+    <color name="transparent">#00FFFFFF</color>
+
+</resources>
